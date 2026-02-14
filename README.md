@@ -107,8 +107,8 @@ The deployed Streamlit application includes:
 
 The application is deployed using **Streamlit Community Cloud**.
 
-* 🔗 GitHub Repository: *(Add your link here)*
-* 🔗 Live Streamlit App: *(Add your deployed app link here)*
+* 🔗 GitHub Repository: https://github.com/nssurya171/ML_Assignment_2.git
+* 🔗 Live Streamlit App: https://gcftpgymuoeynwwqvkgc4a.streamlit.app/
 
 ---
 
